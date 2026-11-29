@@ -20685,9 +20685,7 @@
       "AI / Coding & Dev-Tools"
     ],
     "notes": [],
-    "warnings": [
-      "This repo is currently not maintained. The Maintainer working on a full rewriting of the entire codebase with a more stable, up-to-date architecture."
-    ],
+    "warnings": [],
     "port": 3000,
     "website": "https://github.com/clusterzx/paperless-ai",
     "documentation": "https://github.com/clusterzx/paperless-ai/wiki/1.-Home",
